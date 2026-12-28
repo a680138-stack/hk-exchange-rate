@@ -1,8 +1,8 @@
 {
  "schema": 1,
- "updated_at": "2026-12-27T09:06:01+08:00",
- "updated_label": "2026年12月27日 09:06",
- "date_label": "12月27日",
+ "updated_at": "2026-12-28T09:05:55+08:00",
+ "updated_label": "2026年12月28日 09:05",
+ "date_label": "12月28日",
  "rates": {
   "CNY": {
    "mid": 117.201,
@@ -581,88 +581,88 @@
   "PHP": {
    "mid": 12.234,
    "rows": {
-    "donki": [
-     12.8,
-     12.2
-    ],
-    "pacific": [
-     12.55,
-     12.4
-    ],
-    "cityforex": [
-     12.55,
-     12.25
-    ],
-    "littlegirl": [
-     12.66,
-     12.21
-    ],
-    "dorfort": [
-     12.8,
-     11.9
-    ],
     "winghang": [
      12.7,
      12.1
-    ],
-    "capital": [
-     12.55,
-     12.4
-    ],
-    "ngaukee": [
-     12.806,
-     11.994
-    ],
-    "birdy": [
-     12.74,
-     12.15
     ],
     "kinsing": [
      13.0,
      12.2
     ],
-    "hkforex": [
-     12.55,
-     12.3
+    "birdy": [
+     12.74,
+     12.15
     ],
-    "wuijit": [
-     12.95,
-     11.8
-    ],
-    "gikbok": [
-     12.5,
-     12.25
+    "feiniu": [
+     12.74,
+     12.0
     ],
     "nganfunglck": [
      12.52,
      12.28
     ],
+    "gikbok": [
+     12.5,
+     12.25
+    ],
+    "hkforex": [
+     12.55,
+     12.3
+    ],
+    "dorfort": [
+     12.8,
+     11.9
+    ],
+    "littlegirl": [
+     12.66,
+     12.21
+    ],
+    "capital": [
+     12.55,
+     12.4
+    ],
+    "wuijit": [
+     12.95,
+     11.8
+    ],
+    "donki": [
+     12.8,
+     12.2
+    ],
+    "ngaukee": [
+     12.806,
+     11.994
+    ],
+    "cityforex": [
+     12.55,
+     12.25
+    ],
+    "pacific": [
+     12.55,
+     12.4
+    ],
     "huitong": [
      12.67,
      12.2
-    ],
-    "feiniu": [
-     12.74,
-     12.0
     ]
    },
    "dates": {
-    "donki": "12月27日（YoYoRate）",
-    "pacific": "12月27日（YoYoRate）",
-    "cityforex": "12月27日（YoYoRate）",
-    "littlegirl": "12月27日（YoYoRate）",
-    "dorfort": "12月27日（YoYoRate）",
-    "winghang": "12月27日（YoYoRate）",
-    "capital": "12月27日（YoYoRate）",
-    "ngaukee": "12月27日（YoYoRate）",
-    "birdy": "12月27日（YoYoRate）",
-    "kinsing": "12月27日（YoYoRate）",
-    "hkforex": "12月27日（YoYoRate）",
-    "wuijit": "12月27日（YoYoRate）",
-    "gikbok": "12月27日（YoYoRate）",
-    "nganfunglck": "12月27日（YoYoRate）",
-    "huitong": "12月27日（YoYoRate）",
-    "feiniu": "12月27日（YoYoRate）"
+    "winghang": "12月28日（YoYoRate）",
+    "kinsing": "12月28日（YoYoRate）",
+    "birdy": "12月28日（YoYoRate）",
+    "feiniu": "12月28日（YoYoRate）",
+    "nganfunglck": "12月28日（YoYoRate）",
+    "gikbok": "12月28日（YoYoRate）",
+    "hkforex": "12月28日（YoYoRate）",
+    "dorfort": "12月28日（YoYoRate）",
+    "littlegirl": "12月28日（YoYoRate）",
+    "capital": "12月28日（YoYoRate）",
+    "wuijit": "12月28日（YoYoRate）",
+    "donki": "12月28日（YoYoRate）",
+    "ngaukee": "12月28日（YoYoRate）",
+    "cityforex": "12月28日（YoYoRate）",
+    "pacific": "12月28日（YoYoRate）",
+    "huitong": "12月28日（YoYoRate）"
    }
   }
  },
@@ -672,38 +672,38 @@
     "bochk": {
      "n": "中銀香港",
      "tt": [
-      117.862,
-      116.593
+      117.859,
+      116.59
      ],
      "notes": [
       null,
       null
      ],
-     "date": "電匯價・12月27日 09:02（銀行官網）"
+     "date": "電匯價・12月28日 09:02（銀行官網）"
     },
     "hangseng": {
      "n": "恒生銀行",
      "tt": [
-      118.39,
-      116.28
+      118.16,
+      116.54
      ],
      "notes": [
-      118.79,
-      115.28
+      118.57,
+      115.54
      ],
-     "date": "官網牌價・12月27日 02:07"
+     "date": "官網牌價・12月28日 08:56"
     },
     "hsbc": {
      "n": "滙豐銀行",
      "tt": [
-      118.11,
-      116.41
+      118.03,
+      116.61
      ],
      "notes": [
-      118.69,
-      115.81
+      118.76,
+      115.88
      ],
-     "date": "電匯價・12月26日 05:55（銀行官網）"
+     "date": "電匯價・12月28日 08:43（銀行官網）"
     }
    }
   },
@@ -712,38 +712,38 @@
     "bochk": {
      "n": "中銀香港",
      "tt": [
-      7.864,
-      7.8138
+      7.8638,
+      7.8136
      ],
      "notes": [
       null,
       null
      ],
-     "date": "電匯價・12月27日 09:02（銀行官網）"
+     "date": "電匯價・12月28日 09:02（銀行官網）"
     },
     "hangseng": {
      "n": "恒生銀行",
      "tt": [
-      7.869,
-      7.811
+      7.864,
+      7.814
      ],
      "notes": [
-      7.891,
-      7.759
+      7.886,
+      7.762
      ],
-     "date": "官網牌價・12月27日 02:07"
+     "date": "官網牌價・12月28日 08:56"
     },
     "hsbc": {
      "n": "滙豐銀行",
      "tt": [
-      7.8718,
-      7.805
+      7.8703,
+      7.8057
      ],
      "notes": [
-      7.9003,
-      7.7739
+      7.9012,
+      7.7748
      ],
-     "date": "電匯價・12月26日 05:55（銀行官網）"
+     "date": "電匯價・12月28日 08:43（銀行官網）"
     }
    }
   }
